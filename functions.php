@@ -11,11 +11,11 @@ function getWorkshops(): array
 {
     return [
         [
-            'code' => 'BKL01',
-            'title' => 'Asas Git & GitHub',
-            'hours' => 3,
-            'fee' => 30.00
-        ],
+           'code' => 'BKL01',
+           'title' => 'Asas Git & GitHub',
+           'hours' => 3,
+           'fee' => 35.00
+       ],
         [
             'code' => 'BKL02',
             'title' => 'PHP untuk Pemula',
